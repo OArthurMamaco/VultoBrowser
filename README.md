@@ -1,1 +1,1 @@
-# VultoBrowser
+VultoBrowser is a project created by Arthur Carvalho Rodrigues da Silva, a Brazilian who owns Unified Realism, Vistas Defender, and VultoBrowser. BultoBrowser is an open-source project, which means the code can be used by others, with its own engine called Mint engine.
