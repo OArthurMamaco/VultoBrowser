@@ -1,0 +1,163 @@
+**Copyright © 2026 Arthur Carvalho Rodrigues da Silva.**
+
+Todos os direitos reservados, sujeitos às permissões expressamente concedidas por esta licença.
+
+## 1. PROPRIEDADE
+
+O VultoBrowser, incluindo seu código-fonte, binários compilados, bibliotecas, documentação, interface gráfica do usuário, mecanismo de renderização Menta, páginas internas, recursos visuais originais, arquivos de configuração e outros componentes originais, é um projeto de software original desenvolvido por Arthur Carvalho Rodrigues da Silva, exceto pelos componentes de terceiros regidos por suas respectivas licenças.
+
+O titular dos direitos autorais mantém a propriedade do trabalho original e de seus direitos autorais.
+
+Esta licença concede aos usuários determinados direitos de acessar, utilizar, estudar, modificar e redistribuir o software, sujeitos aos termos especificados abaixo.
+
+## 2. DISPONIBILIDADE DO CÓDIGO-FONTE
+
+O código-fonte do VultoBrowser está publicamente disponível para consulta, estudo, modificação e aprimoramento.
+
+Qualquer pessoa pode acessar o código-fonte e realizar alterações para fins pessoais, educacionais, de pesquisa ou outros fins lícitos, respeitando esta licença.
+
+Não é necessária autorização prévia para inspecionar, editar ou criar versões modificadas do código-fonte.
+
+A disponibilização pública do código-fonte tem como objetivo incentivar o aprendizado, a experimentação, a correção de erros, os aprimoramentos e as contribuições da comunidade.
+
+## 3. MODIFICAÇÕES E TRABALHOS DERIVADOS
+
+Qualquer pessoa pode modificar, adaptar, traduzir, aprimorar ou criar trabalhos derivados com base no VultoBrowser.
+
+As atividades permitidas incluem:
+
+- Editar e aprimorar o código-fonte original.
+- Corrigir erros e solucionar vulnerabilidades de segurança.
+- Adicionar, remover ou modificar funcionalidades.
+- Adaptar o software a diferentes ambientes ou sistemas operacionais.
+- Criar forks e manter versões independentes.
+- Desenvolver projetos derivados com base no código.
+
+Versões modificadas não podem alegar falsamente que são lançamentos oficiais do VultoBrowser.
+
+As modificações não podem remover ou deturpar os avisos de direitos autorais existentes nem os avisos de licença de terceiros.
+
+## 4. REDISTRIBUIÇÃO
+
+Qualquer pessoa pode redistribuir o código-fonte original ou modificado, desde que cumpra as seguintes condições:
+
+- Esta licença deve acompanhar as cópias redistribuídas do software original ou modificado.
+- Os avisos de direitos autorais existentes e os avisos de licença de terceiros aplicáveis devem ser preservados.
+- Os destinatários devem ser informados sobre as modificações adicionais realizadas quando uma versão modificada for distribuída.
+- Versões modificadas não podem ser apresentadas falsamente como versões oficiais ou endossadas pelo desenvolvedor original.
+
+A redistribuição pode ocorrer por meio de repositórios públicos, plataformas de distribuição de software, projetos educacionais ou outros canais lícitos.
+
+A redistribuição de binários compilados também é permitida, desde que os avisos de licença aplicáveis sejam incluídos e a distribuição respeite as licenças pertinentes de terceiros.
+
+## 5. USO COMERCIAL
+
+O software pode ser utilizado em ambientes pessoais, educacionais, de pesquisa, profissionais e comerciais.
+
+Os usuários podem modificar e incorporar o código-fonte do VultoBrowser em seus próprios projetos, inclusive projetos comerciais, desde que cumpram esta licença e todas as licenças aplicáveis de terceiros.
+
+A redistribuição comercial do VultoBrowser ou de trabalhos derivados é permitida nas mesmas condições aplicáveis às demais formas de redistribuição, incluindo a preservação dos avisos de direitos autorais e dos termos da licença.
+
+Esta licença não transfere a propriedade do projeto original VultoBrowser nem autoriza os usuários a alegarem que o desenvolvedor original endossa seus produtos.
+
+## 6. DIREITOS AUTORAIS E ATRIBUIÇÃO
+
+O aviso original de direitos autorais deve ser mantido nas cópias redistribuídas do software e de seu código-fonte.
+
+O aviso original de direitos autorais é:
+
+Copyright © 2026 Arthur Carvalho Rodrigues da Silva.
+
+Os colaboradores podem manter seus próprios avisos de direitos autorais referentes às suas contribuições originais.
+
+Nada nesta licença transfere a propriedade do projeto original aos colaboradores ou usuários.
+
+## 7. MARCAS REGISTRADAS E IDENTIDADE VISUAL
+
+Os nomes "VultoBrowser" e "Menta", juntamente com os logotipos, ícones, nomes de produtos e elementos de identidade visual associados, podem estar sujeitos a direitos de marca registrada ou a outros direitos de propriedade intelectual específicos.
+
+Esta licença não concede automaticamente permissão para utilizar esses nomes ou recursos visuais de maneira que implique endosso oficial, afiliação, patrocínio ou autorização do desenvolvedor original.
+
+Forks e versões modificadas podem identificar corretamente sua relação com o projeto original, mas não podem induzir os usuários a acreditar que versões não oficiais são lançamentos oficiais.
+
+Quaisquer direitos de marca aplicáveis permanecem com seus respectivos titulares.
+
+## 8. COMPONENTES DE TERCEIROS
+
+O VultoBrowser inclui o mecanismo JavaScript Duktape, distribuído sob a Licença MIT.
+
+O Duktape e seus respectivos direitos autorais permanecem propriedade de seus autores e colaboradores.
+
+A licença aplicável ao Duktape e os avisos de direitos autorais associados devem ser preservados conforme seus termos. Uma cópia da licença está disponível no arquivo `third_party/duktape/LICENSE.txt` do projeto.
+
+Outros componentes de terceiros incluídos em uma versão específica permanecem sujeitos às suas respectivas licenças.
+
+Nada nesta licença substitui, revoga ou restringe os direitos concedidos por uma licença aplicável de terceiros.
+
+Se um componente de terceiros for regido por uma licença diferente, essa licença será aplicável ao componente correspondente.
+
+## 9. ISENÇÃO DE GARANTIAS
+
+O VultoBrowser é fornecido "NO ESTADO EM QUE SE ENCONTRA" ("AS IS"), sem garantias de qualquer tipo, expressas ou implícitas, na máxima extensão permitida pela legislação aplicável.
+
+O titular dos direitos autorais não garante que o software estará livre de erros, funcionará sem interrupções, estará protegido contra todas as ameaças, será compatível com todos os sites ou será adequado a qualquer finalidade específica.
+
+O VultoBrowser utiliza o mecanismo de renderização Menta, que implementa apenas um subconjunto das funcionalidades de HTML, CSS e JavaScript. Ele não equivale ao Chromium, Gecko ou WebKit, e seus mecanismos de segurança não constituem um sistema completo de isolamento de navegador (*sandbox*).
+
+Os usuários devem tomar as precauções adequadas ao navegar em sites não confiáveis, baixar arquivos ou utilizar o software em ambientes que exijam segurança elevada.
+
+O titular dos direitos autorais não tem obrigação de fornecer atualizações, manutenção, suporte técnico, correções de segurança ou novas funcionalidades.
+
+Os membros da comunidade podem desenvolver e distribuir, de forma independente, melhorias, correções e modificações.
+
+## 10. LIMITAÇÃO DE RESPONSABILIDADE
+
+Na máxima extensão permitida pela legislação aplicável, o titular dos direitos autorais e os colaboradores não serão responsáveis por danos decorrentes do uso, da impossibilidade de uso, da modificação ou da redistribuição do software.
+
+Isso inclui, sem limitação, danos indiretos, incidentais, especiais ou consequenciais, perda de dados, lucros cessantes, falhas de sistema e incidentes de segurança.
+
+Nada nesta seção exclui ou limita responsabilidades que não possam ser legalmente excluídas ou limitadas pela legislação aplicável.
+
+## 11. SEGURANÇA E DISTRIBUIÇÃO
+
+Os usuários podem obter, inspecionar, modificar, compilar e redistribuir o código-fonte por qualquer canal lícito de distribuição compatível com esta licença.
+
+As versões oficiais podem ser publicadas no repositório designado do projeto ou em outros canais indicados pelo titular dos direitos autorais.
+
+Forks não oficiais e binários modificados são permitidos, mas seus distribuidores não podem apresentá-los falsamente como versões oficiais.
+
+Os usuários devem avaliar de forma independente a integridade e a segurança dos binários baixados, especialmente quando obtidos de fontes não oficiais.
+
+## 12. CONTRIBUIÇÕES
+
+As contribuições para o VultoBrowser podem ser enviadas pelos canais de contribuição designados pelo projeto.
+
+Salvo acordo escrito em contrário, os colaboradores mantêm os direitos autorais sobre suas contribuições originais, concedendo, contudo, as permissões necessárias para que essas contribuições sejam utilizadas, modificadas e redistribuídas sob esta licença quando incorporadas ao projeto.
+
+O envio de uma contribuição não transfere automaticamente os direitos autorais ao desenvolvedor original.
+
+Os colaboradores são responsáveis por garantir que suas contribuições não infrinjam ilegalmente os direitos de terceiros.
+
+## 13. RESCISÃO E CONFORMIDADE
+
+O descumprimento dos termos aplicáveis desta licença poderá resultar na perda das permissões concedidas por ela, observada a legislação aplicável.
+
+Após a rescisão, o usuário afetado deverá interromper as atividades para as quais a autorização tenha sido perdida.
+
+A rescisão não revoga os direitos concedidos de forma independente pelas licenças de terceiros.
+
+## 14. RESERVA DE DIREITOS
+
+Todos os direitos que não forem expressamente concedidos por esta licença permanecem reservados aos respectivos titulares dos direitos autorais, observadas as permissões aqui concedidas e os direitos previstos nas licenças aplicáveis de terceiros.
+
+Se qualquer disposição desta licença for considerada inexequível, as demais disposições permanecerão em vigor na medida permitida pela legislação aplicável.
+
+## 15. DISPOSIÇÕES FINAIS
+
+Ao utilizar, modificar ou redistribuir o VultoBrowser, os usuários concordam em cumprir os termos aplicáveis desta licença.
+
+Esta licença será interpretada de acordo com a legislação aplicável, incluindo as proteções legais obrigatórias que não possam ser afastadas.
+
+Copyright © 2026 Arthur Carvalho Rodrigues da Silva.
+
+Todos os direitos reservados, sujeitos às permissões concedidas por esta licença.
